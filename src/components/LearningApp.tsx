@@ -102,7 +102,7 @@ export default function LearningApp({view}:Props){
   const options=shuffled.slice(0,3);
   setQuiz({target:options[Math.floor(Math.random()*options.length)],options});setChosen("");
  }
- return <div className={view.length===0?"shell home-shell":"shell"}><header className="header"><Link className="brand" href="/"><span className="logo" aria-hidden="true">🌈</span><span>Bé vui học<br/><b>Tiếng Việt</b></span></Link><nav>{view.length>0&&<Link className="nav-button" href="/">🏠 Trang chủ</Link>}{!isAdmin&&<Link className="admin-link" href="/admin" aria-label="Quản trị dành cho người lớn">⚙ <span>Người lớn</span></Link>}</nav></header>
+ return <div className={view.length===0?"shell home-shell":"shell"}><header className="header"><Link className="brand" href="/"><span className="logo" aria-hidden="true">🌈</span><span>Từ điển tương tác<br/><b>2-trong-1</b></span></Link><nav>{view.length>0&&<Link className="nav-button" href="/">🏠 Trang chủ</Link>}{!isAdmin&&<Link className="admin-link" href="/admin" aria-label="Quản trị dành cho người lớn">⚙ <span>Người lớn</span></Link>}</nav></header>
  <main id="main">
  {error&&<div className="notice" role="alert">{error} <button className="pill" onClick={load}>Thử lại</button></div>}
  {!data&&!error&&<p className="loading" role="status">🌟 Đang tải bài học…</p>}
